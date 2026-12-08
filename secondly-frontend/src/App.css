@@ -231,3 +231,23 @@ button:hover {
 .btn-hapus:hover {
   background: #dc2626;
 }
+/* Tampilan mobile: form dan daftar produk ditumpuk satu kolom */
+@media (max-width: 768px) {
+  body {
+    padding: 12px;
+  }
+
+  .ringkasan {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .main-content {
+    grid-template-columns: 1fr;
+  }
+
+  .form-tambah,
+  .daftar-produk-container {
+    padding: 18px;
+  }
+}

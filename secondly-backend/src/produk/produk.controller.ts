@@ -26,6 +26,13 @@ export class ProdukController {
     return this.produkService.findAll();
   }
 
+  // Nilai tambah: statistik katalog (query lanjutan: count + aggregate).
+  // Dideklarasikan sebelum ':id' agar tidak tertangkap ParseIntPipe.
+  @Get('statistik')
+  statistik() {
+    return this.produkService.statistik();
+  }
+
   @Get(':id')
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.produkService.findOne(id);
