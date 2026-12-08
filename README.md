@@ -5,7 +5,6 @@ mengubah status produk (Tersedia/Terjual), dan menghapus produk dari katalog.
 
 - **Nama:** Aradea Satria Permana
 - **NIM:** 103122400014
-- **Tugas:** Bab 10 — Implementasi REST API + PostgreSQL + ORM (Prisma)
 
 ## Teknologi
 
@@ -209,10 +208,3 @@ opsional `GET /produk/statistik` (nilai tambah pada instruksi nomor 6).
 | `DELETE` | `/produk/:id` | Hapus produk | ![DELETE](./Screenshots/DELETE.png) |
 | `POST` | `/produk` | Validasi gagal (`400`) | ![400](./Screenshots/BAD%20REQ.png) |
 | `POST` | `/produk` | Nama duplikat (`409`) | ![409](./Screenshots/CONFLICT.png) |
-
-## Catatan
-
-- File `.env` dan folder `.localdb/` tidak ikut di-commit (lihat `.gitignore`); gunakan `.env.example`
-  sebagai contoh konfigurasi `DATABASE_URL`.
-- Script berguna: `npm run db:start` (PostgreSQL lokal), `npm run db:migrate`, `npm run db:seed`,
-  `npm run db:studio` (Prisma Studio).
